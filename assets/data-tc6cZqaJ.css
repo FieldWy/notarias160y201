@@ -3,3 +3,4 @@
 .notario-card.pendiente{border-left:3px solid #9E8D32}
 .notario-nota-inicio,.servicios-note,.pendiente-box,.pendientes-intro,.aviso-warning{background:#F6F2E6;border-left:3px solid #9E8D32}
 .pendiente-box strong{color:#0E1F3D}
+.revision-banner{display:none!important}
