@@ -1,0 +1,1 @@
+import{t as e}from"./data-Dw1rjSpP.js";document.addEventListener(`DOMContentLoaded`,()=>{t()});function t(){let t=document.getElementById(`aviso-content`);t&&(t.innerHTML=e.avisoPrivacidad.contenido)}
