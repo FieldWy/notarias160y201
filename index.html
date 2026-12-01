@@ -19,19 +19,18 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     
     <title>Notarías Asociadas 160 & 201 | Estado de México</title>
-    <script type="module" crossorigin src="/notarias160y201/assets/main-_lW7leUT.js"></script>
-    <link rel="modulepreload" crossorigin href="/notarias160y201/assets/data-BnWv-veX.js">
-    <link rel="stylesheet" crossorigin href="/notarias160y201/assets/data-tc6cZqaJ.css">
+    <script type="module" crossorigin src="/notarias160y201/assets/main-DnRLWW4c.js"></script>
+    <link rel="modulepreload" crossorigin href="/notarias160y201/assets/data-BoD1wxL3.js">
+    <link rel="stylesheet" crossorigin href="/notarias160y201/assets/data-DXXRrV1m.css">
+    <link rel="stylesheet" crossorigin href="/notarias160y201/assets/main-CYmPBJUg.css">
   </head>
   <body>
-    </div>
-    </div>
-
     <!-- Header -->
-    <header class="header">
+    <header class="header" id="header">
+      <div class="scroll-progress"></div>
       <div class="container">
         <nav class="nav">
           <div class="logo-container">
@@ -43,12 +42,13 @@
             <span></span>
           </button>
           <ul class="nav-menu">
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#asociacion">La Asociación</a></li>
-            <li><a href="#notarios">Notarios</a></li>
-            <li><a href="#servicios">Servicios</a></li>
-            <li><a href="#ubicacion">Ubicación</a></li>
-            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#inicio" class="nav-link">Inicio</a></li>
+            <li><a href="#asociacion" class="nav-link">La Asociación</a></li>
+            <li><a href="#notarios" class="nav-link">Notarios</a></li>
+            <li><a href="#servicios" class="nav-link">Servicios</a></li>
+            <li><a href="#ubicacion" class="nav-link">Ubicación</a></li>
+            <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            <li><a href="#contacto" class="nav-cta magnetic">Agendar cita</a></li>
           </ul>
         </nav>
       </div>
@@ -58,57 +58,80 @@
     <main>
       <!-- Hero Section -->
       <section id="inicio" class="hero">
+        <div class="hero-bg parallax-bg" style="background-image: url('./img/hero-despacho.jpg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-grid-lines"></div>
         <div class="container">
           <div class="hero-content">
-            <div class="hero-logo">
+            <div class="hero-logo fade-in-up">
               <img src="./assets/logo.jpg" alt="Notarías Asociadas 160 & 201">
             </div>
-            <h2 class="hero-title">Excelencia Notarial<br>en el Estado de México</h2>
-            <p class="hero-subtitle">Notarías Asociadas • Desde 2023</p>
-            <p class="hero-description">
-              Dos notarios titulares, una sola oficina. Desde febrero de 2023, las Notarías Públicas 160 y 201 del Estado de México actúan de forma asociada, con autorización del Ejecutivo del Estado publicada en la <em>Gaceta del Gobierno</em>, para brindarle un servicio notarial continuo y con seguridad jurídica.
-            </p>
-            <div class="hero-notaries">
-              <div class="hero-notary">
-                <strong>Notaría Pública 160</strong>
-                <span>Lic. Andrés Carlos Viesca Urquiaga</span>
-              </div>
-              <div class="hero-notary">
-                <strong>Notaría Pública 201</strong>
-                <span>Mtro. Luis Gerardo De la Peña Gutiérrez</span>
-              </div>
+            <h1 class="hero-title split-text">
+              <span class="line">Excelencia Notarial</span>
+              <span class="line">en el Estado de México</span>
+            </h1>
+            <p class="hero-subtitle fade-in-up" style="animation-delay: 0.8s;">Dos notarías asociadas, un servicio integral</p>
+            <div class="hero-ctas fade-in-up" style="animation-delay: 1s;">
+              <a href="#contacto" class="cta-button cta-button-primary magnetic">Agendar Cita</a>
+              <a href="#servicios" class="cta-button cta-button-secondary">Servicios</a>
             </div>
-            <div class="hero-ctas">
-              <a href="#contacto" class="cta-button cta-button-primary">Agendar Cita</a>
-              <a href="#ubicacion" class="cta-button cta-button-secondary">Ubicación</a>
+            <div class="hero-stats fade-in-up" style="animation-delay: 1.2s;">
+              <div class="stat-item stat-item-featured">
+                <div class="stat-number counter" data-target="21">0</div>
+                <div class="stat-label">Años de<br>Trayectoria Notarial</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number counter" data-target="2">0</div>
+                <div class="stat-label">Notarías<br>Asociadas</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number counter" data-target="2005">0</div>
+                <div class="stat-label">Notario<br>desde</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number counter" data-target="2023">0</div>
+                <div class="stat-label">Asociadas<br>desde</div>
+              </div>
             </div>
           </div>
+        </div>
+        <div class="scroll-indicator">
+          <span></span>
+          <p>Scroll</p>
         </div>
       </section>
 
       <!-- La Asociación -->
-      <section id="asociacion" class="section section-bg-off-white">
+      <section id="asociacion" class="section section-bg-off-white reveal-section">
+        <div class="section-number-bg" aria-hidden="true">01</div>
         <div class="container">
-          <div class="section-header">
+          <div class="section-header reveal-element">
             <span class="section-number">01</span>
             <h2 class="section-title">La Asociación</h2>
           </div>
-          <div class="asociacion-intro">
-            <p class="section-lead">
-              La Ley del Notariado del Estado de México permite que dos notarios del mismo municipio se asocien. 
-              La asociación de las Notarías 160 y 201 fue autorizada por Acuerdo del Ejecutivo del Estado 
-              publicado en la <em>Gaceta del Gobierno</em> el 8 de febrero de 2023 (Tomo CCXV, No. 24). 
-              El convenio de asociación y el aviso de inicio de funciones como notarios asociados se publicaron el 16 de febrero de 2023.
-            </p>
-            <div class="asociacion-highlight">
-              <h3>Cómo funciona la asociación</h3>
-              <ul>
-                <li>Cada notario actúa con su propio sello notarial</li>
-                <li>Prohibida la intervención de ambos notarios en un mismo acto</li>
-                <li>Suplencia recíproca de ausencias sin contraprestación</li>
-                <li>Actuación en el protocolo de la Notaría 160 (la de mayor antigüedad)</li>
-                <li>Garantía de servicio continuo para nuestros clientes</li>
-              </ul>
+          <div class="asociacion-content-with-image">
+            <div class="asociacion-text">
+              <div class="asociacion-intro">
+                <p class="section-lead">
+                  Con 21 años de trayectoria notarial, la Ley del Notariado del Estado de México permite que dos notarios del mismo municipio se asocien. 
+                  La asociación de las Notarías 160 y 201 fue autorizada por Acuerdo del Ejecutivo del Estado 
+                  publicado en la <em>Gaceta del Gobierno</em> el 8 de febrero de 2023 (Tomo CCXV, No. 24). 
+                  El convenio de asociación y el aviso de inicio de funciones como notarios asociados se publicaron el 16 de febrero de 2023.
+                </p>
+                <div class="asociacion-highlight">
+                  <h3>Cómo funciona la asociación</h3>
+                  <ul>
+                    <li>Cada notario actúa con su propio sello notarial</li>
+                    <li>Prohibida la intervención de ambos notarios en un mismo acto</li>
+                    <li>Suplencia recíproca de ausencias sin contraprestación</li>
+                    <li>Actuación en el protocolo de la Notaría 160 (la de mayor antigüedad)</li>
+                    <li>Garantía de servicio continuo para nuestros clientes</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="asociacion-image">
+              <img src="./img/firma-escritura.jpg" alt="Firma de escritura notarial" loading="lazy">
             </div>
           </div>
             <div class="asociacion-grid">
@@ -216,8 +239,23 @@
         </div>
       </section>
 
+      <!-- Atención Personalizada -->
+      <section class="section atencion-personalizada">
+        <div class="atencion-bg" style="background-image: url('./img/asesoria-clientes.jpg');"></div>
+        <div class="atencion-overlay"></div>
+        <div class="container">
+          <div class="atencion-content">
+            <h2>Atención Personalizada</h2>
+            <p>Cada caso recibe la atención especializada que merece. Nuestros notarios lo acompañan en cada etapa de su trámite, brindando asesoría clara y profesional.</p>
+            <a href="#contacto" class="cta-button cta-button-primary">Agendar Consulta</a>
+          </div>
+        </div>
+      </section>
+
       <!-- Contacto -->
-      <section id="contacto" class="section section-bg-off-white">
+      <section id="contacto" class="section section-bg-off-white contacto-with-bg">
+        <div class="contacto-bg-pattern" style="background-image: url('./img/sello-detalle.jpg');"></div>
+        <div class="contacto-bg-overlay"></div>
         <div class="container">
           <div class="section-header">
             <span class="section-number">05</span>
@@ -251,10 +289,6 @@
                 <p>Viernes de 8:30 a 16:00 h</p>
               </div>
 
-              <div class="pendiente-box" style="margin-top: 1.5rem;">
-                <p><strong>⚠️ Pendiente confirmar:</strong> Número de WhatsApp</p>
-              </div>
-
               <div style="margin-top: 2rem;">
                 <p><strong>Dirección:</strong></p>
                 <address>
@@ -266,16 +300,11 @@
             </div>
             
             <div class="contacto-form-container">
-              <h3>Envíanos un Mensaje</h3>
+              <h3>Agenda tu Cita</h3>
               <form id="contacto-form" class="contacto-form">
                 <div class="form-group">
                   <label for="nombre">Nombre completo *</label>
                   <input type="text" id="nombre" name="nombre" required>
-                </div>
-                
-                <div class="form-group">
-                  <label for="email">Correo electrónico *</label>
-                  <input type="email" id="email" name="email" required>
                 </div>
                 
                 <div class="form-group">
@@ -284,18 +313,28 @@
                 </div>
                 
                 <div class="form-group">
-                  <label for="asunto">Asunto *</label>
-                  <input type="text" id="asunto" name="asunto" required>
+                  <label for="correo">Correo electrónico *</label>
+                  <input type="email" id="correo" name="correo" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="notaria">Notaría preferida *</label>
+                  <select id="notaria" name="notaria" required>
+                    <option value="">Seleccionar...</option>
+                    <option value="160">Notaría 160</option>
+                    <option value="201">Notaría 201</option>
+                    <option value="cualquiera">Cualquiera</option>
+                  </select>
                 </div>
                 
                 <div class="form-group">
                   <label for="mensaje">Mensaje *</label>
-                  <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                  <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
                 </div>
                 
-                <button type="submit" class="submit-button">Enviar mensaje</button>
+                <button type="submit" class="submit-button">Enviar Solicitud</button>
                 <p class="form-note">
-                  <small>* Campos obligatorios. Este formulario abre tu cliente de correo.</small>
+                  <small>* Campos obligatorios</small>
                 </p>
               </form>
             </div>
